@@ -1,6 +1,7 @@
 <h3 align='center'>  Flow Diagram: Surescripts + AI Agent + PA Prediction + Submission </h3>
                     
-                    
+<h4 align='center'> Prescription → AI Agent Pre-Check → ML Probability → RAG Policy Validation →
+PA Required? → (Doctor decides alternative or proceed) → Surescripts → PA Submission → Payer Decision </h4>            
                     
                     ┌────────────────────────────┐
                     │   Prescriber (EMR / EHR)    │
